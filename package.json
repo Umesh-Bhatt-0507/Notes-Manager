@@ -1,0 +1,19 @@
+{
+  "name": "personal_notes_manager",
+  "version": "1.0.0",
+  "description": "Notes manager app build using mern concepts.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Umesh-Bhatt-0507/Notes-Manager.git"
+  },
+  "author": "Umesh Bhatt",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Umesh-Bhatt-0507/Notes-Manager/issues"
+  },
+  "homepage": "https://github.com/Umesh-Bhatt-0507/Notes-Manager#readme"
+}
