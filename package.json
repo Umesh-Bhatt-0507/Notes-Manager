@@ -15,5 +15,10 @@
   "bugs": {
     "url": "https://github.com/Umesh-Bhatt-0507/Notes-Manager/issues"
   },
-  "homepage": "https://github.com/Umesh-Bhatt-0507/Notes-Manager#readme"
+  "homepage": "https://github.com/Umesh-Bhatt-0507/Notes-Manager#readme",
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14"
+  }
 }
