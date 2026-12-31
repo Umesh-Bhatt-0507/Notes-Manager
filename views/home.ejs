@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home Page</title>
+    <link rel="stylesheet" href="home.css">
 </head>
 <body>
-    <h1>Notes App</h1>
+    <h1 class="heading">Notes App</h1>
     <div class="newNote">
         <%- include("form.ejs") %>
     </div>
@@ -15,6 +16,14 @@
             <div class="note">
                 <h3><%= note.title %></h3>
                 <p><%= note.content %></p>
+                <div class="btns">
+                    <form action="/edit/<%=note.id%>" method="get">
+                        <button>Edit</button>
+                    </form>
+                    <form action="/delete/<%=note.id%>?_method=DELETE" method="POST">
+                        <button type="submit">Delete</button>
+                    </form>
+                </div>
             </div>
         <% } %>
     </div>

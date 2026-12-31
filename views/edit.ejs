@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit note</title>
+    <link rel="stylesheet" href="/form.css">
+</head>
+<body style="display: flex; align-items: center; justify-content: center; height: 30rem;">
+    <form action="/edit/<%=curr.id%>?_method=PATCH" method="post" >
+        <h3>Edit Note</h3>
+        <input type="text" name="title" id="title" value="<%= curr.title %>">
+        <textarea name="content" id="content" ><%= curr.content %></textarea>
+        <button type="submit">Edit Note</button>
+    </form>
+</body>
+</html>
