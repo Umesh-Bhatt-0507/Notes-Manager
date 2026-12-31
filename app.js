@@ -57,6 +57,12 @@ app.patch("/edit/:id",(req,res)=>{
     res.redirect("/");
 })
 
+app.get("/notes/:id",(req,res)=>{
+    let {id} =req.params;
+    note=notes.find((note)=> note.id===id);
+    res.render("note.ejs",{note});
+})
+
 app.listen(port,()=>{
     console.log(`App is listen on port ${port}`);
 });

@@ -15,9 +15,10 @@
         <% for(note of notes){ %>
             <div class="note">
                 <h3><%= note.title %></h3>
-                <p><%= note.content %></p>
+                <p><%= note.content.slice(0,35) %></p>
+                <button ><a style="color: white; text-decoration: none;" href="/notes/<%=note.id%>">Open</a></button>
                 <div class="btns">
-                    <form action="/edit/<%=note.id%>" method="get">
+                    <form action="/edit/<%=note.id%> " method="get">
                         <button>Edit</button>
                     </form>
                     <form action="/delete/<%=note.id%>?_method=DELETE" method="POST">
